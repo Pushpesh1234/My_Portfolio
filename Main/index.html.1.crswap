@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="root">
+    <nav>
+    
+        <ul class="nav-list">
+    
+  <div class="ul-child1">
+  <li class="div-child">
+  <a href="#">P</a></li>
+  </div>
+  <div class="ul-child2">
+  <li><a href="#resume">Resume</a></li>
+  <li class="div-child"><a href="#skills">Skills</a></li>
+  <li class="div-child"><a href="#projects">Projects</a></li> 
+  <li class="div-child"><a href="#Contact">Contact</a></li> 
+  
+
+ </div>
+   </ul>
+</nav>
+    <header>
+    <div class="container">
+    <div class="heading">
+    <h1 class="f1">welcome to <br>my Portfilio</h1>
+    </div>
+    <div class="p-text">
+        <p>Hey there!Hey there! This is Pushpesh! As a front developer,</p>
+        <p>I'm thrilled to have you here. I have experience building </p>
+        <p>responsive websites, creating intuitive user interfaces,</p> 
+        <p>and optimizing website performance.
+        <p>Thank you for stopping by,and I hope you enjoy exploring my portfolio!</p>
+    </div>
+    </div>
+</div>
+</header>
+    <Section id="Skills">
+    
+    </Section>
+</body>
+<script>
+    document.querySelectorAll('.div-child').forEach((item)=>{
+        item.addEventListener('click',function(e){
+             e.preventDefault();
+             document.item.getAttribute('href').s
+        })
+    })
+</script>
+</html>

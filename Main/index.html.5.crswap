@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="animation.css">
+
+</head>
+
+<body>
+    <div id="grad">
+        <div class="root">
+            <nav>
+
+                <ul class="nav-list">
+
+                    <div class="ul-child1">
+                        <li class="not-child">
+                            <a href="index.html">P</a>
+                        </li>
+                    </div>
+                    <div class="ul-child2">
+                        <li class="not-child"><a
+                                href="https://drive.google.com/file/d/1K4_sz_MrVJ8vSZHO1nnGSpoegp_6bIhJ/view?usp=sharing"
+                                target="_blank">Resume</a></li>
+                        <li class="div-child"><a href="#skills">Skills</a></li>
+                        <li class="div-child"><a href="#projects">Projects</a></li>
+                        <li class="div-child"><a href="#Contact">Contact</a></li>
+
+
+                    </div>
+                </ul>
+            </nav>
+            <header>
+                <div class="container">
+                    <div class="heading">
+                        <h1 class="f1">welcome to <br>my Portfilio</h1>
+                    </div>
+                    <div class="p-text">
+                        <p>Hey there!Hey there! This is Pushpesh! As a front developer,</p>
+                        <p>I'm thrilled to have you here. I have experience building </p>
+                        <p>responsive websites, creating intuitive user interfaces,</p>
+                        <p>and optimizing website performance.
+                        <p>Thank you for stopping by,and I hope you enjoy exploring my portfolio!</p>
+                    </div>
+                </div>
+        </div>
+        </header>
+        <!-- Skills Page Start here ////////////////////////////////////////// -->
+        <Section id="skills">
+            <div class="page-2">Technical Skills</div>
+            <div class="parent-grid">
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>HTML</div>
+                        <div class="learn-more"><a href="https://html.com" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">HTML is a standard markup language used to create and structure content on
+                        the web.</div>
+                </div>
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>JavaScript</div>
+                        <div class="learn-more"><a href="https://JavaScript.com" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">JavaScript is a programming language used for creating interactive and
+                        dynamic web pages. It is
+                        widely used for both client-side and server-side development.</div>
+                </div>
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>Node</div>
+                        <div class="learn-more"><a href="https://Nodejs.org" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">Node.js is an open-source, cross-platform JavaScript runtime environment that
+                        allows developers
+                        to run JavaScript code outside of a web browser, commonly used for building server-side
+                        applications.</div>
+                </div>
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>Tailwaind</div>
+                        <div class="learn-more"><a href="https://tailwindcss.com/" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">Tailwind CSS is a utility-first CSS framework for rapidly building modern
+                        websites without ever
+                        leaving your HTML.</div>
+                </div>
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>React</div>
+                        <div class="learn-more"><a href="https://react.dev" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">React.js is an open-source JavaScript library used for building user
+                        interfaces. It allows
+                        developers to create reusable UI components and efficiently manage changes to the UI based on
+                        data updates.</div>
+                </div>
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>CSS</div>
+                        <div class="learn-more"><a href="https://www.w3schools.com/css/default.asp"
+                                target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">It is a stylesheet language used for describing the presentation of a
+                        document written in HTML,
+                        including colors, fonts, layouts, and animations.</div>
+                </div>
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>Express jS</div>
+                        <div class="learn-more"><a href="https://expressjs.com/" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">Express is a minimal and flexible Node.js web application framework that
+                        provides a robust set
+                        of features for web and mobile applications.</div>
+                </div>
+
+                <div class="child-grid">
+                    <div class="card-flex">
+                        <div>MongoDB</div>
+                        <div class="learn-more"><a href="https://www.mongodb.com/" target="_blank">Learn More</a></div>
+                    </div>
+                    <div class="card-text">MongoDB is a non-relational document database that provides support for
+                        JSON-like storage. The
+                        MongoDB database has a flexible data model that enables you to store unstructured data.</div>
+                </div>
+
+            </div>
+        </Section>
+        <!-- /////////////////////////////Projects Page///////////////////////////////////////////// -->
+        <section id="projects">
+            <div>Projects I've worked on</div>
+
+            <div class="main-container">
+                <!-- projects-1 -->
+                <div class="grid-projects">
+
+                    <div class="p-info">
+                        <div class="tools">
+                            <div class="na-tool">01 HTML5</div>
+                            <div class="na-tool">02 CSS</div>
+                            <div class="na-tool">03 JavaScript</div>
+                        </div>
+
+                        <div class="text-h">
+        <div class="heading">TO DO LIST</div>
+                            <p>A "to-do list" is a method of organizing tasks, appointments, and goals to improve
+                                productivity and organization. It's a list of things that need to be completed, often
+                                organized by urgency or priority. </p>
+                        </div>
+
+                        <div class="direction">
+                            <div class="source"><span><i class=""></i></span>Source</div>
+                            <div class="live">live link</div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="p-img">1<img src=""></div>
+            </div>
+            <!-- projects-2 -->
+            <div class="grid-projects">
+                <div class="p-info">hello2</div>
+                <div class="p-img">2<img src=""></div>
+            </div>
+            <!-- projects-3 -->
+            <div class="grid-projects">
+                <div class="p-info">hello3</div>
+                <div class="p-img">3<img src=""></div>
+            </div>
+            <!-- projects-4 -->
+            <div class="grid-projects">
+                <div class="p-info">hello4</div>
+                <div class="p-img">4<img src=""></div>
+            </div>
+    </div>
+    </section>
+    </div>
+</body>
+<script>
+    const collection = document.querySelectorAll('.div-child a')
+    collection.forEach((anchor) => {
+
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(anchor.getAttribute('href'))
+
+            target.scrollIntoView({ behavior: 'smooth' });
+        })
+    })
+</script>
+
+</html>

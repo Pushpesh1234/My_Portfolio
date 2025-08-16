@@ -1,0 +1,39 @@
+*{
+ box-sizing: border-box;
+ body{
+    background-image: url('images/portfolio-bg.jpg');
+    background-size:
+ }
+ .root{
+    
+
+ }
+}
+.nav-list{
+    display:flex;
+    list-style-type: none;
+     justify-content: space-between;
+     background-color:rgba(0,0,0,0.8);
+     
+    
+}
+ li >a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+.container{
+    display:flex;
+    
+    
+}
+.ul-child2{
+  display:flex;
+  
+}
+.div-child{
+    padding:20px;
+   
+}
+.heading{
+ color:white;
+}
